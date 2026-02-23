@@ -1,0 +1,12 @@
+{
+    "sources": [
+        "C:\\Users\\raykp\\OneDrive\\Pictures\\Camera Roll 1"
+    ],
+    "destinations": [
+        "C:\\!consolidation\\organized\\Images",
+        "C:\\!consolidation\\organized\\Videos"
+    ],
+    "categories": ["images", "videos"],
+    "dryRun": true,
+    "saveDatabases": true
+}
